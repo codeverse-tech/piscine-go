@@ -1,1 +1,2 @@
-Hello rnichola
+#!/bin/bash
+echo "Hello rnichola!"
