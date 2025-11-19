@@ -1,1 +1,1 @@
-ls -ltu --time=atime --indicator-stlye=slash --format=single-colume | grep -v '^\.' | paste -sd,
+ls -ltu --time=atime --indicator-style=slash --format=single-colume | grep -v '^\.' | paste -sd,
