@@ -1,7 +1,10 @@
 package main
 
+import "fmt"
+
 func main() {
 	for charact := 'a'; charact <= 'z'; charact++ {
-		ft.Println("%c", charact)
+		fmt.Printf("%c", charact)
 	}
+	fmt.Println()
 }
