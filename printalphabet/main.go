@@ -1,10 +1,10 @@
 package main
 
-import "fmt"
+import "github.com/01-edu/z01"
 
 func main() {
 	for charact := 'a'; charact <= 'z'; charact++ {
-		fmt.Printf("%c", charact)
+		z01.PrintRune(charact)
 	}
-	fmt.Println()
+	z01.PrintRune('\n')
 }
