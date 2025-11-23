@@ -6,4 +6,5 @@ func main() {
 	for r := 'z'; r >= 'a'; r-- {
 		z01.PrintRune(r)
 	}
+	fmt.PrintRune('\')
 }
