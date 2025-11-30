@@ -7,7 +7,21 @@ import (
 )
 
 func main() {
-	for _, r := range os.Args[0] {
+	name := os.Args[0]
+
+	lastSlash := -1
+
+	for i, r := range name {
+		if r == '/' {
+			lastSlash = i
+		}
+	}
+
+	if lastSlash != -1 {
+		name = name[lastSlash+1:]
+	}
+
+	for _, r := range name {
 		z01.PrintRune(r)
 	}
 	z01.PrintRune('\n')
