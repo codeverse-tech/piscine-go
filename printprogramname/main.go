@@ -1,14 +1,13 @@
 package main
 
-import (
-	"os"
+import "fmt"
 
-	"github.com/01-edu/z01"
-)
-
-func expect(t *testing.T, got, want interface{}) {
-    if !reflect.DeepEqual(got, want) {
-        t.Fatalf("expected %v, got %v", want, got)  // This triggers panic in case of failure
+func main() {
+    x := 5
+    if x > 10 {
+        fmt.Println("x is greater than 10")
+    } else {
+        fmt.Println("x is less than or equal to 10")
     }
 }
 
