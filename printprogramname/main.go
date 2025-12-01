@@ -6,16 +6,11 @@ import (
 	"github.com/01-edu/z01"
 )
 
-func main() {
-	name := os.Args[0] // full path or executable name
-
-	// Find last slash '/'
-	lastSlash := -1
-	for i, ch := range name {
-		if ch == '/' {
-			lastSlash = i
-		}
-	}
+func expect(t *testing.T, got, want interface{}) {
+    if !reflect.DeepEqual(got, want) {
+        t.Fatalf("expected %v, got %v", want, got)  // This triggers panic in case of failure
+    }
+}
 
 	// Extract program name
 	if lastSlash != -1 {
