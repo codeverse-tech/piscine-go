@@ -6,7 +6,7 @@ func CollatzCountdown(start int) int {
     }
     count := 0
     for start != 1 {
-        if start%2 = 0 == 0{
+        if start%2 == 0{
             n /= 2
         } else {
             n = 3*n + 1
