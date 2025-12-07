@@ -10,5 +10,5 @@ func Abort(a, b, c, d, e int) int {
 			}
 		}
 	}
-	return arr[]
+	return arr[1]
 }
