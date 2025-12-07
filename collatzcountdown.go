@@ -11,5 +11,7 @@ func CollatzCountdown(start int) int {
         } else {
             n = 3*n + 1
         }
+        count++
     }
+    return count
 }
