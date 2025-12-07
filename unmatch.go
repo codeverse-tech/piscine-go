@@ -1,17 +1,17 @@
-package piscine 
+package piscine
 
-func Unmatch(a []init) init {
-    count := make(map[int]int)
+func Unmatch(a []int) int {
+	count := make(map[int]int)
 
-    for _, num := range a {
-        count[num]++
-    }
+	for _, num := range a {
+		count[num]++
+	}
 
-    for _, num := range a {
-        if count[sum]%2 != 0 {
-            return num
-        }
-    }
-    
-    return -1
+	for _, num := range a {
+		if count[num]%2 != 0 {
+			return num
+		}
+	}
+
+	return -1
 }
