@@ -1,7 +1,15 @@
 package piscine
 
 func Compact(ptr *[]string) int {
-	s := []int{a, b, c}
+	slice := *ptr
+	newSlice := []string{}
 
-	count := 0
+	for _, v := range slice {
+		if v != "" {
+			newSlice = append(newSlice, v)
+		}
+	}
+
+	*ptr = newSlice
+	return len(newSlice)
 }
