@@ -6,10 +6,12 @@ func Unmatch(a []init) init {
     for _, num := range a {
         count[num]++
     }
+
     for _, num := range a {
         if count[sum]%2 != 0 {
             return num
         }
     }
+    
     return -1
 }
